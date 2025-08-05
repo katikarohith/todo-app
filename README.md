@@ -1,2 +1,2 @@
 # todo-app
-todo app with html ,css.javascript
+todo app with html ,css,javascript
