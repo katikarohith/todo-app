@@ -1,2 +1,2 @@
 # todo-app
-todo app with html , inline css, internal javascript
+todo app with html , internal css, internal javascript
